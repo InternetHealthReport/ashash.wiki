@@ -1,6 +1,6 @@
-Welcome to the ashash wiki!
+# Welcome to the ashash wiki!
 
-Working with Kafka, from Talha:
+## Working with Kafka, from Talha:
 Okay so I am working with kafka 2.1.0, you can download kafka here if you don't already have it: (https://kafka.apache.org/downloads#2.1.0). After getting kafka, do the following steps:
 1) cd into your kafka folder. For example mine is /Users/Talha/repos/iij/kafkaScripts/kafka_2.11-2.1.0/
 2) Go to config/server.properties and change log.retention.hours to equal -1. (This is so that records with old timestamps don't disappear).
